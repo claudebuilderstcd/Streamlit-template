@@ -17,11 +17,14 @@ This template provides:
 
 Make sure you have Python installed (Python 3.8 or higher recommended).
 
-### 2. Clone This Repository
+### 2. Clone This Repository and Create a Virtual Environment
 
 ```bash
 git clone <your-repo-url>
 cd Streamlit-template
+
+python3 -m venv .venv
+source .venv/bin/activate  # On Windows, use `.venv\Scripts\activate`
 ```
 
 ### 3. Install Dependencies
@@ -117,15 +120,22 @@ Streamlit-template/
 
 ## Troubleshooting
 
+### Python Virtual Environment
+
+- Make sure you created `.venv`
+- Check that your Python version is correct (e.g., `python3 -m venv .venv`)
+- Activate the virtual environment with `source .venv/bin/activate` (on Windows, use `.venv\Scripts\activate`)
+- Install dependencies with `pip install -r requirements.txt`
+
+### "Module not found" errors
+
+Run `pip install -r requirements.txt` again to install dependencies.
+
 ### "Please add your ANTHROPIC_API_KEY"
 
 - Make sure you created `.streamlit/secrets.toml` (not just the .example file)
 - Check that your API key is correctly pasted with no extra spaces
 - The file should contain: `ANTHROPIC_API_KEY = "sk-..."`
-
-### "Module not found" errors
-
-Run `pip install -r requirements.txt` again to install dependencies.
 
 ### Port already in use
 
