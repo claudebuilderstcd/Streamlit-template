@@ -19,7 +19,7 @@ Make sure you have Python installed (Python 3.8 or higher recommended).
 
 ### 2. Use this template to create your own repository and Create a Virtual Environment
 
-First, click "Use this template" button at the top-right corner, then go to your own repository.
+First, click "Use this template" button at the top-right corner to create a new repository, then go to your own repository.
 
 ```bash
 git clone <your-repo-url>
