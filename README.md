@@ -1,6 +1,6 @@
 # 🤖 Streamlit + Claude Template
 
-A simple starter template for building AI applications with Streamlit and Claude AI. Perfect for hackathons and quick prototypes!
+A simple starter template for building AI applications with Streamlit and Claude AI API.
 
 ## What's Included
 
@@ -69,7 +69,7 @@ Modify the API call in `app.py` to add a system prompt:
 with client.messages.stream(
     model="claude-sonnet-4-20250514",
     max_tokens=1024,
-    system="You are a helpful assistant specialized in...",  # Add this line
+    system="You are a helpful assistant specialized in...",  # Add this line, this is the system prompt you'll give to the AI
     messages=[{"role": m["role"], "content": m["content"]}
              for m in st.session_state.messages],
 ) as stream:
@@ -100,9 +100,7 @@ Check out the [Streamlit documentation](https://docs.streamlit.io/) for more com
 
 You can change the model in the API call:
 
-- `claude-sonnet-4-20250514` - Most capable (current)
-- `claude-3-5-sonnet-20241022` - Fast and capable
-- `claude-3-5-haiku-20241022` - Fastest and most affordable
+Please refer to this guide [Choosing the best model to start with](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)
 
 ## Project Structure
 
@@ -112,7 +110,7 @@ Streamlit-template/
 ├── requirements.txt                # Python dependencies
 ├── .streamlit/
 │   ├── secrets.toml.example       # Template for API keys
-│   └── secrets.toml               # Your actual API keys (not in git)
+│   └── secrets.toml               # Your actual API keys (NOT in git)
 ├── .gitignore                     # Files to exclude from git
 └── README.md                      # This file
 ```
@@ -143,6 +141,7 @@ If port 8501 is busy, Streamlit will automatically try the next available port (
 
 - Check the code comments in `app.py` for explanations
 - Visit [Streamlit Forum](https://discuss.streamlit.io/)
+- Ask our on-site volunteers directly or in our [Hackathon Discord Channel](https://discord.gg/5ntWRVzh) 
 - Read [Claude API docs](https://docs.anthropic.com/)
 
 ## Happy Building! 🚀
